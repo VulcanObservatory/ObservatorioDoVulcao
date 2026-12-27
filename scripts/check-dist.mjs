@@ -3,9 +3,10 @@ import { join, relative } from 'node:path';
 
 const base = '/ObservatorioDoVulcao/';
 const dist = 'dist';
-const wanted = ['', 'arquitetura', 'modulos/dj', 'modulos/jornal', 'modulos/radio', 'modulos/vulcao-mais', 'modulos/observatorio', 'participar/contribuir', 'participar/publicacao'];
+const wanted = ['', 'arquitetura', 'modulos/dj', 'modulos/jornal', 'modulos/radio', 'modulos/vulcao-mais', 'modulos/observatorio', 'participar/contribuir', 'participar/publicacao', 'referencia/readme-completo'];
 for (const page of wanted) await stat(join(dist, page, 'index.html'));
 for (const a of ['vulcao.svg', 'fluxo.svg', 'fluxo.gif']) await stat(join(dist, 'assets', a));
+for (const a of ['planalto.svg', 'jornal-filtros.gif', 'corta-edicao.gif']) await stat(join(dist, 'readme', a));
 async function walk(r) {
   const all = await readdir(r, { withFileTypes: true });
   return (await Promise.all(all.map((e) => e.isDirectory() ? walk(join(r, e.name)) : join(r, e.name)))).flat();
@@ -27,4 +28,4 @@ for (const p of paths) {
   }
 }
 if (misses.size) throw new Error([...misses].join('\n'));
-console.log(`${wanted.length} rotas, 3 recursos visuais e links internos conferidos.`);
+console.log(`${wanted.length} rotas, 6 recursos visuais e links internos conferidos.`);
