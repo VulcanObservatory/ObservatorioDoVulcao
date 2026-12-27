@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 260" role="img" aria-labelledby="t d">
+<title id="t">Da fonte ao leitor</title><desc id="d">Fontes públicas alimentam áreas independentes de coleta, edição e interface. A revisão precede a publicação.</desc>
+<rect width="820" height="260" rx="28" fill="#211612" />
+<path d="M117 142h593" fill="none" stroke="#f4a369" stroke-width="5" stroke-dasharray="6 8" />
+<g fill="#341f16" stroke="#f4a369" stroke-width="2"><rect x="32" y="105" width="165" height="75" rx="12"/><rect x="229" y="105" width="165" height="75" rx="12"/><rect x="426" y="105" width="165" height="75" rx="12"/><rect x="623" y="105" width="165" height="75" rx="12"/></g>
+<g fill="#fff0e2" font-family="system-ui, sans-serif" text-anchor="middle"><text x="410" y="65" font-size="30" font-weight="700">Da fonte ao leitor</text><text x="114" y="150" font-size="18">Fontes públicas</text><text x="311" y="150" font-size="18">Módulos</text><text x="508" y="150" font-size="18">Revisão</text><text x="705" y="150" font-size="18">Publicação</text></g>
+</svg>

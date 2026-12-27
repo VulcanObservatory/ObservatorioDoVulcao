@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" role="img" aria-labelledby="t d">
+<title id="t">Silhueta do Vulcão</title><desc id="d">O sol laranja sobe sobre o contorno topográfico de uma montanha escura.</desc>
+<rect x="2" y="2" width="236" height="156" rx="30" fill="#1d1410" stroke="#fa995f" stroke-width="4" />
+<circle cx="169" cy="55" r="23" fill="#ffa66d" />
+<path d="M17 128 57 100 78 108 111 63 128 76 145 72 191 113 221 122" fill="none" stroke="#ffb587" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 135 64 115 80 118 113 82 125 93 144 88 183 121 208 130M67 139 100 118 114 101 125 108 143 105 173 129M105 140 117 127 130 122 154 132" fill="none" stroke="#de723a" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
