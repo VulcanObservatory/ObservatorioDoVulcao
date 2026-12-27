@@ -6,7 +6,7 @@
 
 **Guia público dos módulos do Observatório no Planalto de Poços de Caldas.**
 
-[Visite o Observatório](https://vulcao.org/) · [Mapa técnico](src/content/docs/arquitetura.md) · [Como contribuir](src/content/docs/participar/contribuir.md)
+[Visite o Observatório](https://vulcao.org/) · [Mapa técnico](src/content/docs/arquitetura.md) · [Referência técnica completa](src/content/docs/referencia/readme-completo.md) · [Como contribuir](src/content/docs/participar/contribuir.md)
 
 </div>
 

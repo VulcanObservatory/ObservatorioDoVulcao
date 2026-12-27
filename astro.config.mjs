@@ -16,6 +16,7 @@ export default defineConfig({
       {label:'Visão geral', items:[{label:'Comece aqui',slug:''},{label:'Mapa da arquitetura',slug:'arquitetura'}]},
       {label:'Módulos', items:[{autogenerate:{directory:'modulos'}}]},
       {label:'Participar', items:[{autogenerate:{directory:'participar'}}]},
+      {label:'Referência', items:[{autogenerate:{directory:'referencia'}}]},
     ],
   })],
 });
