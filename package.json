@@ -1,0 +1,8 @@
+{
+  "name": "observatorio-do-vulcao-docs",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.23.4"},
+  "scripts": {"dev":"astro dev","build":"astro build","test":"node scripts/check-dist.mjs"},
+  "dependencies": {"astro":"7.5.3","@astrojs/starlight":"0.43.4","@astrojs/markdown-remark":"7.4.0"}
+}

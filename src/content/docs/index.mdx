@@ -1,0 +1,33 @@
+---
+title: Explore o Observatório do Vulcão
+description: Um guia aos módulos, às fontes e aos próximos passos do Observatório do Vulcão.
+template: splash
+hero:
+  tagline: Informação pública sobre o Planalto de Poços de Caldas, do acervo à publicação. Saiba o que está no ar, o que está em integração e onde contribuir.
+  image:
+    file: ../../assets/vulcao.svg
+    alt: Contorno de uma montanha com um sol laranja
+  actions:
+    - text: Explorar a arquitetura
+      link: arquitetura/
+      icon: right-arrow
+    - text: Abrir o Observatório
+      link: https://vulcao.org/
+      variant: minimal
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## Módulos em destaque
+
+<CardGrid stagger>
+  <LinkCard title="DJ Vulcão" href="modulos/dj/" description="Mesa no navegador, modos de acesso e o que falta validar entre dispositivos." />
+  <LinkCard title="Jornal do Vulcão" href="modulos/jornal/" description="Fontes públicas, coleta, revisão e edições que você pode abrir ou baixar." />
+  <LinkCard title="Rádio Vulcão" href="modulos/radio/" description="Diretório no ar. A transmissão comunitária distribuída ainda está em integração." />
+  <LinkCard title="Vulcão+" href="modulos/vulcao-mais/" description="Proposta de proteção no navegador, ainda sem compatibilidade validada ou lançamento público confirmado." />
+  <LinkCard title="Biblioteca, mapa e Corta!" href="modulos/observatorio/" description="Acervo regional, mapa e estúdio de cortes. Cada módulo com seu ponto de entrada." />
+</CardGrid>
+
+## O que significam os estados?
+
+**Publicado:** tem um endereço que a equipe pôde conferir. **Em integração:** há trabalho de conexão, sem promessa de disponibilidade. **Proposta:** descreve o que se quer fazer, sem fingir que existe uma versão para instalar.
