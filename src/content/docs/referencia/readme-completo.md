@@ -321,4 +321,4 @@ node workers/vulcan-api/test-municipios.mjs
 
 O código original que o **Observatório do Vulcão** pode licenciar segue a [GNU General Public License, versão 3](https://www.gnu.org/licenses/gpl-3.0.html) (`GPL-3.0-only`). Dados, mapas, fontes, modelos, mídias e dependências mantêm suas próprias licenças. Isso não licencia o repositório nem o site inteiro sob um único termo. Preserve avisos de código e créditos por obra, como o [aviso de Vue Bits](https://github.com/VulcanObservatory/vulcanobservatory.github.io/blob/main/components/vo/NOTICE.md) e as [licenças do Corta!](https://github.com/VulcanObservatory/vulcanobservatory.github.io/blob/main/tools-art/corta/LEIA-ME.md#desenvolvimento). As fontes abertas, as comunidades locais e a curadoria do Observatório tornam este trabalho possível.
 
-*made by Tupã Levi and its tech tools* · **Observatório do Vulcão**
+**Observatório do Vulcão**
