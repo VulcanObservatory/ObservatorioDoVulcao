@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       repo:
-        description: 'Repositório da organização (ex.: vulcan-desktop)'
+        description: 'Repositorio da organizacao (ex.: vulcan-desktop)'
         required: true
         type: string
       workflow:
@@ -12,7 +12,7 @@ on:
         default: ci.yml
         type: string
       ref:
-        description: 'Branch (vazio = padrão do repositório)'
+        description: 'Branch (vazio = padrao do repositorio)'
         required: false
         type: string
 permissions:
@@ -24,6 +24,9 @@ jobs:
       - name: Disparar
         env:
           HUB_TOKEN: ${{ secrets.HUB_TOKEN }}
+          INPUT_REPO: ${{ inputs.repo }}
+          INPUT_WORKFLOW: ${{ inputs.workflow }}
+          INPUT_REF: ${{ inputs.ref }}
         run: |
           if [ -z "$HUB_TOKEN" ]; then
             echo "Segredo HUB_TOKEN ausente: sem ele nao e possivel disparar fluxo em outro repositorio."
@@ -36,7 +39,3 @@ jobs:
             -d "$corpo" \
             "https://api.github.com/repos/VulcanObservatory/${INPUT_REPO}/actions/workflows/${INPUT_WORKFLOW}/dispatches" \
             -w 'HTTP %{http_code}\n'
-        env:
-          INPUT_REPO: ${{ inputs.repo }}
-          INPUT_WORKFLOW: ${{ inputs.workflow }}
-          INPUT_REF: ${{ inputs.ref }}
