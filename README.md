@@ -31,7 +31,7 @@ Cada projeto tem o seu próprio fluxo de integração. O estado atual de todos p
 
 ## Ferramentas de código aberto que usamos (forks)
 
-Os forks existem para acompanhar e, quando preciso, propor correções aos projetos originais. Não são cópias de trabalho nosso: o trabalho acontece nos repositórios acima.
+Os forks ficam como referência direta dos projetos originais e como base para propor correções a eles. Não são cópias de trabalho nosso: o trabalho acontece nos repositórios acima. **Nenhum é descartável** — a organização mantém todos de propósito.
 
 Alguns forks não são espelho: levam personalização nossa. A coluna Estado diz qual é o caso.
 
@@ -86,7 +86,9 @@ Alguns forks não são espelho: levam personalização nossa. A coluna Estado di
 
 O app do miniPaint publicado em `vulcao.org/ferramentas/minipaint/` é o upstream **com a camada Vulcanic**: tema escuro/claro do site, cabeçalho integrado, seleções no padrão do site, campos numéricos com arrastar, painel de Assets e o console Python com Pyodide local. Hoje essa camada é aplicada por patch no momento do build e o código-fonte dela ainda não está neste fork; a publicação dele aqui é trabalho pendente e está anotada como tal.
 
-Os demais forks não têm commit nosso: são acompanhamento dos projetos originais, e podem ser removidos se não estiverem sendo usados para propor correções.
+O miniPaint personalizado tem casa oficial aqui: branch [`vulcan/theme-header-plugins`](https://github.com/VulcanObservatory/miniPaint/tree/vulcan/theme-header-plugins) do fork, um commit único sobre o upstream `5e7a189` com a camada Vulcanic inteira (169 arquivos). O bundle compilado continua indo nos pacotes de publicação do site, sem `dist/` no repositório.
+
+Os demais forks não têm commit nosso: são referência dos projetos originais e ficam mantidos como estão.
 
 ## Orquestração
 
