@@ -1,0 +1,42 @@
+name: Disparar fluxo de outro projeto
+on:
+  workflow_dispatch:
+    inputs:
+      repo:
+        description: 'Repositório da organização (ex.: vulcan-desktop)'
+        required: true
+        type: string
+      workflow:
+        description: 'Arquivo do fluxo (ex.: ci.yml)'
+        required: true
+        default: ci.yml
+        type: string
+      ref:
+        description: 'Branch (vazio = padrão do repositório)'
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  disparar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Disparar
+        env:
+          HUB_TOKEN: ${{ secrets.HUB_TOKEN }}
+        run: |
+          if [ -z "$HUB_TOKEN" ]; then
+            echo "Segredo HUB_TOKEN ausente: sem ele nao e possivel disparar fluxo em outro repositorio."
+            exit 1
+          fi
+          corpo=$(jq -nc --arg ref "${INPUT_REF:-}" '{ref: ($ref | if . == "" then null else . end)}')
+          curl -sS -X POST \
+            -H "Authorization: Bearer $HUB_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            -d "$corpo" \
+            "https://api.github.com/repos/VulcanObservatory/${INPUT_REPO}/actions/workflows/${INPUT_WORKFLOW}/dispatches" \
+            -w 'HTTP %{http_code}\n'
+        env:
+          INPUT_REPO: ${{ inputs.repo }}
+          INPUT_WORKFLOW: ${{ inputs.workflow }}
+          INPUT_REF: ${{ inputs.ref }}
