@@ -18,14 +18,14 @@ O guia que ficava neste README está preservado em [README-GUIA.md](README-GUIA.
 
 | Repositório | O que é | Pilha | Estado | Onde ver |
 | --- | --- | --- | --- | --- |
-| [Vulcan-Observatory](https://github.com/VulcanObservatory/Vulcan-Observatory) | Site oficial (vulcao.org): Nuxt 3, páginas, dados do planalto, PWA. | Nuxt 3 · Vue 3 | produção | https://vulcao.org |
-| [vulcan-desktop](https://github.com/VulcanObservatory/vulcan-desktop) | Aplicativos de mesa (Windows, macOS, Linux) em Tauri. | Rust · Tauri | build contínuo | — |
-| [vulcan-ios](https://github.com/VulcanObservatory/vulcan-ios) | Aplicativo iOS. | Swift | em desenvolvimento | — |
-| [vulcan-android](https://github.com/VulcanObservatory/vulcan-android) | Aplicativo Android. | Kotlin | em desenvolvimento | — |
-| [vulcao-protege-plus](https://github.com/VulcanObservatory/vulcao-protege-plus) | App Android de proteção civil da região. | Kotlin | publicado (APK em releases) | — |
-| [dj-vulcao](https://github.com/VulcanObservatory/dj-vulcao) | Entrada da prévia do DJ Vulcão (mesa de áudio no navegador). | JS | prévia | https://vulcao.org/dj/ |
-| [vulcan-support](https://github.com/VulcanObservatory/vulcan-support) | Site de apoio (HTML/CSS/JS estático). | HTML · CSS · JS | estável | — |
-| [vulcanobservatory.github.io](https://github.com/VulcanObservatory/vulcanobservatory.github.io) | Cópia antiga do site publicada na raiz da org. | Nuxt 3 | arquivar (substituído pelo Vulcan-Observatory) | — |
+| [Vulcan-Observatory](https://github.com/VulcanObservatory/Vulcan-Observatory) | Site oficial (vulcao.org): Nuxt 3, páginas, dados do planalto, PWA. | espelho do original | Nuxt 3 · Vue 3 | produção | https://vulcao.org |
+| [vulcan-desktop](https://github.com/VulcanObservatory/vulcan-desktop) | Aplicativos de mesa (Windows, macOS, Linux) em Tauri. | espelho do original | Rust · Tauri | build contínuo | — |
+| [vulcan-ios](https://github.com/VulcanObservatory/vulcan-ios) | Aplicativo iOS. | espelho do original | Swift | em desenvolvimento | — |
+| [vulcan-android](https://github.com/VulcanObservatory/vulcan-android) | Aplicativo Android. | espelho do original | Kotlin | em desenvolvimento | — |
+| [vulcao-protege-plus](https://github.com/VulcanObservatory/vulcao-protege-plus) | App Android de proteção civil da região. | espelho do original | Kotlin | publicado (APK em releases) | — |
+| [dj-vulcao](https://github.com/VulcanObservatory/dj-vulcao) | Entrada da prévia do DJ Vulcão (mesa de áudio no navegador). | espelho do original | JS | prévia | https://vulcao.org/dj/ |
+| [vulcan-support](https://github.com/VulcanObservatory/vulcan-support) | Site de apoio (HTML/CSS/JS estático). | espelho do original | HTML · CSS · JS | estável | — |
+| [vulcanobservatory.github.io](https://github.com/VulcanObservatory/vulcanobservatory.github.io) | Cópia antiga do site publicada na raiz da org. | espelho do original | Nuxt 3 | arquivar (substituído pelo Vulcan-Observatory) | — |
 
 Cada projeto tem o seu próprio fluxo de integração. O estado atual de todos pode ser visto em [Actions da organização](https://github.com/VulcanObservatory) ou gerado por `scripts/hub-status.mjs` (veja abaixo).
 
@@ -33,52 +33,60 @@ Cada projeto tem o seu próprio fluxo de integração. O estado atual de todos p
 
 Os forks existem para acompanhar e, quando preciso, propor correções aos projetos originais. Não são cópias de trabalho nosso: o trabalho acontece nos repositórios acima.
 
-| Fork | Para que usamos |
-| --- | --- |
-| [AdGuardHome](https://github.com/VulcanObservatory/AdGuardHome) | DNS com bloqueio |
-| [Awesome-Design-Tools](https://github.com/VulcanObservatory/Awesome-Design-Tools) | acompanhamento do projeto original |
-| [BlockNote](https://github.com/VulcanObservatory/BlockNote) | Editor de texto em blocos |
-| [OpenCut](https://github.com/VulcanObservatory/OpenCut) | Edição de vídeo |
-| [Sortable](https://github.com/VulcanObservatory/Sortable) | Listas reordenáveis |
-| [Stirling-PDF](https://github.com/VulcanObservatory/Stirling-PDF) | Ferramentas de PDF |
-| [Tone.js](https://github.com/VulcanObservatory/Tone.js) | Áudio no navegador (DJ Vulcão) |
-| [auto-editor](https://github.com/VulcanObservatory/auto-editor) | Corte automático de vídeo |
-| [awesome](https://github.com/VulcanObservatory/awesome) | acompanhamento do projeto original |
-| [awesome-audio-plugins-dev](https://github.com/VulcanObservatory/awesome-audio-plugins-dev) | acompanhamento do projeto original |
-| [awesome-design-systems](https://github.com/VulcanObservatory/awesome-design-systems) | acompanhamento do projeto original |
-| [awesome-pdf](https://github.com/VulcanObservatory/awesome-pdf) | acompanhamento do projeto original |
-| [awesome-privacy](https://github.com/VulcanObservatory/awesome-privacy) | acompanhamento do projeto original |
-| [awesome-selfhosted](https://github.com/VulcanObservatory/awesome-selfhosted) | acompanhamento do projeto original |
-| [cryptpad](https://github.com/VulcanObservatory/cryptpad) | Documentos colaborativos |
-| [demucs](https://github.com/VulcanObservatory/demucs) | Separação de faixas de áudio |
-| [design-resources-for-developers](https://github.com/VulcanObservatory/design-resources-for-developers) | acompanhamento do projeto original |
-| [dns-blocklists](https://github.com/VulcanObservatory/dns-blocklists) | Listas de bloqueio |
-| [docuseal](https://github.com/VulcanObservatory/docuseal) | Assinatura de documentos |
-| [docx-editor](https://github.com/VulcanObservatory/docx-editor) | Edição de DOCX |
-| [excalidraw](https://github.com/VulcanObservatory/excalidraw) | Lousa usada em /ferramentas/excalidraw |
-| [ffmpeg.wasm](https://github.com/VulcanObservatory/ffmpeg.wasm) | Conversão de mídia no navegador |
-| [fontsource](https://github.com/VulcanObservatory/fontsource) | Fontes self-hosted |
-| [hedgedoc](https://github.com/VulcanObservatory/hedgedoc) | Notas colaborativas |
-| [iconify](https://github.com/VulcanObservatory/iconify) | Ícones |
-| [interact.js](https://github.com/VulcanObservatory/interact.js) | Arrastar e redimensionar |
-| [miniPaint](https://github.com/VulcanObservatory/miniPaint) | Editor de imagem em /ferramentas/minipaint |
-| [motion](https://github.com/VulcanObservatory/motion) | Animações de interface |
-| [motion-canvas](https://github.com/VulcanObservatory/motion-canvas) | Animação por código |
-| [navidrome](https://github.com/VulcanObservatory/navidrome) | Servidor de áudio |
-| [open-source-alternatives](https://github.com/VulcanObservatory/open-source-alternatives) | acompanhamento do projeto original |
-| [openverse](https://github.com/VulcanObservatory/openverse) | Busca de mídia livre |
-| [pagedjs](https://github.com/VulcanObservatory/pagedjs) | Paginação de páginas para impressão |
-| [pandoc](https://github.com/VulcanObservatory/pandoc) | Conversão de documentos |
-| [paperless-ngx](https://github.com/VulcanObservatory/paperless-ngx) | Acervo documental |
-| [pdf-lib](https://github.com/VulcanObservatory/pdf-lib) | Gerar e editar PDF |
-| [pdf.js](https://github.com/VulcanObservatory/pdf.js) | Leitura de PDF no navegador |
-| [penpot](https://github.com/VulcanObservatory/penpot) | Referência de editor de design |
-| [public-apis](https://github.com/VulcanObservatory/public-apis) | Catálogo de APIs públicas |
-| [typst](https://github.com/VulcanObservatory/typst) | Composição tipográfica |
-| [uBlock](https://github.com/VulcanObservatory/uBlock) | Bloqueio de anúncios (referência) |
-| [wavesurfer.js](https://github.com/VulcanObservatory/wavesurfer.js) | Forma de onda de áudio |
-| [whisper.cpp](https://github.com/VulcanObservatory/whisper.cpp) | Transcrição de áudio |
-| [yjs](https://github.com/VulcanObservatory/yjs) | Colaboração em tempo real |
+Alguns forks não são espelho: levam personalização nossa. A coluna Estado diz qual é o caso.
+
+| Fork | Para que usamos | Estado |
+| --- | --- | --- |
+| [AdGuardHome](https://github.com/VulcanObservatory/AdGuardHome) | DNS com bloqueio | espelho do original |
+| [Awesome-Design-Tools](https://github.com/VulcanObservatory/Awesome-Design-Tools) | acompanhamento do projeto original | espelho do original |
+| [BlockNote](https://github.com/VulcanObservatory/BlockNote) | Editor de texto em blocos | espelho do original |
+| [OpenCut](https://github.com/VulcanObservatory/OpenCut) | Edição de vídeo | espelho do original |
+| [Sortable](https://github.com/VulcanObservatory/Sortable) | Listas reordenáveis | espelho do original |
+| [Stirling-PDF](https://github.com/VulcanObservatory/Stirling-PDF) | Ferramentas de PDF | espelho do original |
+| [Tone.js](https://github.com/VulcanObservatory/Tone.js) | Áudio no navegador (DJ Vulcão) | espelho do original |
+| [auto-editor](https://github.com/VulcanObservatory/auto-editor) | Corte automático de vídeo | espelho do original |
+| [awesome](https://github.com/VulcanObservatory/awesome) | acompanhamento do projeto original | espelho do original |
+| [awesome-audio-plugins-dev](https://github.com/VulcanObservatory/awesome-audio-plugins-dev) | acompanhamento do projeto original | espelho do original |
+| [awesome-design-systems](https://github.com/VulcanObservatory/awesome-design-systems) | acompanhamento do projeto original | espelho do original |
+| [awesome-pdf](https://github.com/VulcanObservatory/awesome-pdf) | acompanhamento do projeto original | espelho do original |
+| [awesome-privacy](https://github.com/VulcanObservatory/awesome-privacy) | acompanhamento do projeto original | espelho do original |
+| [awesome-selfhosted](https://github.com/VulcanObservatory/awesome-selfhosted) | acompanhamento do projeto original | espelho do original |
+| [cryptpad](https://github.com/VulcanObservatory/cryptpad) | Documentos colaborativos | espelho do original |
+| [demucs](https://github.com/VulcanObservatory/demucs) | Separação de faixas de áudio | espelho do original |
+| [design-resources-for-developers](https://github.com/VulcanObservatory/design-resources-for-developers) | acompanhamento do projeto original | espelho do original |
+| [dns-blocklists](https://github.com/VulcanObservatory/dns-blocklists) | Listas de bloqueio | espelho do original |
+| [docuseal](https://github.com/VulcanObservatory/docuseal) | Assinatura de documentos | espelho do original |
+| [docx-editor](https://github.com/VulcanObservatory/docx-editor) | Edição de DOCX | espelho do original |
+| [excalidraw](https://github.com/VulcanObservatory/excalidraw) | Lousa usada em /ferramentas/excalidraw | build self-hosted publicado em /ferramentas/excalidraw |
+| [ffmpeg.wasm](https://github.com/VulcanObservatory/ffmpeg.wasm) | Conversão de mídia no navegador | espelho do original |
+| [fontsource](https://github.com/VulcanObservatory/fontsource) | Fontes self-hosted | espelho do original |
+| [hedgedoc](https://github.com/VulcanObservatory/hedgedoc) | Notas colaborativas | espelho do original |
+| [iconify](https://github.com/VulcanObservatory/iconify) | Ícones | espelho do original |
+| [interact.js](https://github.com/VulcanObservatory/interact.js) | Arrastar e redimensionar | espelho do original |
+| [miniPaint](https://github.com/VulcanObservatory/miniPaint) | Editor de imagem em /ferramentas/minipaint | **personalizado (Vulcanic)**: tema, cabeçalho integrado, seleções e campos com arrastar. O build publicado em vulcao.org sai daqui; o código-fonte da personalização ainda vive fora da org (ver abaixo) |
+| [motion](https://github.com/VulcanObservatory/motion) | Animações de interface | espelho do original |
+| [motion-canvas](https://github.com/VulcanObservatory/motion-canvas) | Animação por código | espelho do original |
+| [navidrome](https://github.com/VulcanObservatory/navidrome) | Servidor de áudio | espelho do original |
+| [open-source-alternatives](https://github.com/VulcanObservatory/open-source-alternatives) | acompanhamento do projeto original | espelho do original |
+| [openverse](https://github.com/VulcanObservatory/openverse) | Busca de mídia livre | espelho do original |
+| [pagedjs](https://github.com/VulcanObservatory/pagedjs) | Paginação de páginas para impressão | espelho do original |
+| [pandoc](https://github.com/VulcanObservatory/pandoc) | Conversão de documentos | espelho do original |
+| [paperless-ngx](https://github.com/VulcanObservatory/paperless-ngx) | Acervo documental | espelho do original |
+| [pdf-lib](https://github.com/VulcanObservatory/pdf-lib) | Gerar e editar PDF | espelho do original |
+| [pdf.js](https://github.com/VulcanObservatory/pdf.js) | Leitura de PDF no navegador | espelho do original |
+| [penpot](https://github.com/VulcanObservatory/penpot) | Referência de editor de design | espelho do original |
+| [public-apis](https://github.com/VulcanObservatory/public-apis) | Catálogo de APIs públicas | espelho do original |
+| [typst](https://github.com/VulcanObservatory/typst) | Composição tipográfica | espelho do original |
+| [uBlock](https://github.com/VulcanObservatory/uBlock) | Bloqueio de anúncios (referência) | espelho do original |
+| [wavesurfer.js](https://github.com/VulcanObservatory/wavesurfer.js) | Forma de onda de áudio | espelho do original |
+| [whisper.cpp](https://github.com/VulcanObservatory/whisper.cpp) | Transcrição de áudio | espelho do original |
+| [yjs](https://github.com/VulcanObservatory/yjs) | Colaboração em tempo real | espelho do original |
+
+## Onde vive o código personalizado
+
+O app do miniPaint publicado em `vulcao.org/ferramentas/minipaint/` é o upstream **com a camada Vulcanic**: tema escuro/claro do site, cabeçalho integrado, seleções no padrão do site, campos numéricos com arrastar, painel de Assets e o console Python com Pyodide local. Hoje essa camada é aplicada por patch no momento do build e o código-fonte dela ainda não está neste fork; a publicação dele aqui é trabalho pendente e está anotada como tal.
+
+Os demais forks não têm commit nosso: são acompanhamento dos projetos originais, e podem ser removidos se não estiverem sendo usados para propor correções.
 
 ## Orquestração
 
