@@ -1,0 +1,14 @@
+# Estado dos projetos
+
+Atualizado em 2026-12-29 05:56 UTC.
+
+| Projeto | Último fluxo | Estado | Quando | Link |
+| --- | --- | --- | --- | --- |
+| Vulcan-Observatory | Deploy Pages | ⏳ em andamento | 2026-12-29 05:54 UTC | [execução](https://github.com/VulcanObservatory/Vulcan-Observatory/actions/runs/52460100814) |
+| vulcan-desktop | CI | ⏳ em andamento | 2026-12-29 05:46 UTC | [execução](https://github.com/VulcanObservatory/vulcan-desktop/actions/runs/52459064550) |
+| vulcan-ios | iOS build (manual runner) | ✅ passou | 2026-12-29 04:59 UTC | [execução](https://github.com/VulcanObservatory/vulcan-ios/actions/runs/52452868975) |
+| vulcan-android | CI | ✅ passou | 2026-12-28 13:54 UTC | [execução](https://github.com/VulcanObservatory/vulcan-android/actions/runs/52309377612) |
+| vulcao-protege-plus | GitHub Pages — landing | ❌ falhou | 2026-12-27 21:02 UTC | [execução](https://github.com/VulcanObservatory/vulcao-protege-plus/actions/runs/52170961296) |
+| dj-vulcao | — | — sem execução | — | [repo](https://github.com/VulcanObservatory/dj-vulcao) |
+| vulcan-support | — | — sem execução | — | [repo](https://github.com/VulcanObservatory/vulcan-support) |
+| VulcanObservatory | Documentação | ✅ passou | 2026-12-27 15:57 UTC | [execução](https://github.com/VulcanObservatory/VulcanObservatory/actions/runs/52133769968) |
